@@ -37,9 +37,9 @@
 
 **三个系统为什么答案差这么多：**
 
-- **Linux**：USB Wi-Fi 驱动绝大多数在内核主线里（mac80211 体系），芯片进了主线就是免驱；只有厂商自己维护的 DKMS 驱动才需要安装。代价是版本门槛，备注里的「5.18+」就是内核 5.18 起免驱。
+- **Linux**：USB Wi-Fi 驱动绝大多数在内核主线里（mac80211 体系），芯片进了主线就是免驱；只有厂商自己维护的 DKMS 驱动才需要安装。代价是版本门槛，备注里的「5.18 起」就是内核 5.18 起免驱。
 - **Windows**：没有 Wi-Fi 的 USB 通用类驱动，插上后基本都要装厂商驱动。卖家说的「免驱」通常指随盒附了驱动盘、或机器上已预装该驱动，重装系统后往往就失效了。
-- **macOS**：原生驱动只覆盖 Apple 自己的无线模块。第三方 USB 网卡要靠厂商 kext，现在只有 Realtek 系有社区 kext（仅 Intel Mac、需关闭 SIP、接口显示为「802.11n NIC」而不是 Wi-Fi 菜单），Apple Silicon 与 MediaTek / Ralink / Atheros 基本无解。
+- **macOS**：原生驱动只覆盖 Apple 自己的无线模块。第三方 USB 网卡要靠厂商 kext，现在只有 Realtek 系有社区 kext（[chris1111/macOS-RTL-WIFI](https://github.com/chris1111/macOS-RTL-WIFI)，仅 Intel Mac、需关闭 SIP、接口显示为「802.11n NIC」而不是 Wi-Fi 菜单），Apple Silicon 与 MediaTek / Ralink / Atheros 基本无解。
 
 > 表里的「免驱」只认系统自带驱动。第三方 kext、DKMS、厂商安装包统一算「需驱动」或「部分可用」。
 
