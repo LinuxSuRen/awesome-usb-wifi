@@ -1,0 +1,11 @@
+name: AIC8800D80
+vendor: AIC
+vid_pid: "a69c:8d80"
+wifi: Wi-Fi 6
+bus: USB 2.0
+windows: unknown
+linux: driver
+macos: unknown
+products: AIC WLAN USB 网卡（a69c:8d80）
+note: 需社区驱动 aic8800d80 的 legacy-mcu1 分支（DKMS）；热重启后要拔插约 20 秒才恢复
+source: https://github.com/shenmintao/aic8800d80/issues/180

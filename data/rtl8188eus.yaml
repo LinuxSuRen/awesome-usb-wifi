@@ -1,0 +1,11 @@
+name: RTL8188EUS
+vendor: Realtek
+vid_pid: "0bda:8179"
+wifi: Wi-Fi 4
+bus: USB 2.0
+windows: driver
+linux: free
+macos: partial
+products: TP-Link TL-WN722N v2/v3
+note: 内核 rtl8xxxu；macOS 需第三方 kext（仅 Intel Mac）
+source: https://cateee.net/lkddb/web-lkddb/RTL8XXXU.html

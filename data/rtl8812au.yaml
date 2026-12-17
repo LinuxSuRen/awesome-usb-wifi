@@ -1,0 +1,11 @@
+name: RTL8812AU
+vendor: Realtek
+vid_pid: "0bda:8812"
+wifi: Wi-Fi 5
+bus: USB 3.0
+windows: driver
+linux: free
+macos: partial
+products: ALFA AWUS036ACH、TP-Link Archer T4U v1
+note: 内核 rtw88（6.14 起），旧内核用 DKMS 驱动；macOS 需第三方 kext（仅 Intel Mac）
+source: https://github.com/morrownr/8812au-20210820

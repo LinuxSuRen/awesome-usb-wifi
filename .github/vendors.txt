@@ -1,0 +1,6 @@
+# vendor 白名单：README.tpl 的 $icons / $descs 与 data/*.yaml 的 vendor 必须与这里一致
+AIC
+MediaTek
+Qualcomm Atheros
+Ralink
+Realtek

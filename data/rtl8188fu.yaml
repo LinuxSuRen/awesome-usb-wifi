@@ -1,0 +1,11 @@
+name: RTL8188FU
+vendor: Realtek
+vid_pid: "0bda:f179"
+wifi: Wi-Fi 4
+bus: USB 2.0
+windows: driver
+linux: free
+macos: unknown
+products: N150 迷你网卡（多种白牌）
+note: 内核 rtl8xxxu；macOS 无已验证驱动（社区 kext 未覆盖 8188FU）
+source: https://cateee.net/lkddb/web-lkddb/RTL8XXXU.html

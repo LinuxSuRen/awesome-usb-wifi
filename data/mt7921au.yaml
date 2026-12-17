@@ -1,0 +1,11 @@
+name: MT7921AU
+vendor: MediaTek
+vid_pid: "0e8d:7961"
+wifi: Wi-Fi 6E
+bus: USB 3.0
+windows: driver
+linux: free
+macos: unsupported
+products: ALFA AWUS036AXML、Netgear A8000
+note: 内核 mt7921u（5.18 起），AP 模式 5.19 起；Windows 需厂商驱动
+source: https://github.com/morrownr/USB-WiFi/blob/main/home/USB_WiFi_Adapters_that_are_supported_with_Linux_in-kernel_drivers.md

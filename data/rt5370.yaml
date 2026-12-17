@@ -1,0 +1,11 @@
+name: RT5370
+vendor: Ralink
+vid_pid: "148f:5370"
+wifi: Wi-Fi 4
+bus: USB 2.0
+windows: partial
+linux: free
+macos: unsupported
+products: 早期 N150 网卡（RT5370 方案）
+note: 内核 rt2800usb；Windows 官方驱动止于 Win7/8
+source: https://cateee.net/lkddb/web-lkddb/RT2800USB.html

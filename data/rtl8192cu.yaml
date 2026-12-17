@@ -1,0 +1,11 @@
+name: RTL8192CU
+vendor: Realtek
+vid_pid: "0bda:8178"
+wifi: Wi-Fi 4
+bus: USB 2.0
+windows: driver
+linux: free
+macos: partial
+products: TP-Link TL-WN823N v1 等 N300 网卡
+note: 内核 rtl8192cu / rtl8xxxu；macOS 需第三方 kext（仅 Intel Mac）
+source: https://cateee.net/lkddb/web-lkddb/RTL8192CU.html

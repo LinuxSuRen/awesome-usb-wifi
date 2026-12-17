@@ -1,0 +1,39 @@
+name: validate
+
+on:
+  pull_request:
+
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate entries
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 .github/scripts/validate_data.py
+
+      - name: Check links
+        run: python3 .github/scripts/check_links.py
+
+      - name: README is generated
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -qx 'README.md'; then
+            echo "::error::README.md 由 generator 自动生成，请只修改 data/*.yaml 或 README.tpl"
+            exit 1
+          fi

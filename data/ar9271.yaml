@@ -1,0 +1,11 @@
+name: AR9271
+vendor: Qualcomm Atheros
+vid_pid: "0cf3:9271"
+wifi: Wi-Fi 4
+bus: USB 2.0
+windows: partial
+linux: free
+macos: unsupported
+products: ALFA AWUS036NHA、TP-Link TL-WN722N v1
+note: 内核 ath9k_htc（2.6.35 起）；Windows 驱动止于 Win7/8
+source: https://cateee.net/lkddb/web-lkddb/ATH9K_HTC.html
