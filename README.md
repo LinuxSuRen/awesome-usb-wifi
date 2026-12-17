@@ -114,6 +114,10 @@ lsmod | grep -E 'mt76|rtw|rtl|ath9k|rt2800'
 
 查到 VID:PID 后直接在[表里](#目录)搜：同一款芯片不同品牌共用一行，「常见产品」列只是举例。
 
+## 配套工具
+
+本表只回答「这张网卡能不能用」。真要改本机网络配置（切静态 IP、改 DNS、连 Wi-Fi、改 hosts、开关系统代理），可以用 [net-tool](https://github.com/LinuxSuRen/net-tool)：单个二进制覆盖 macOS / Windows / Linux，同一套命令加自带 Web UI，`net-tool list` 一次看清本机网卡与地址，多张无线网卡时用 `--iface` 指定。
+
 ## 贡献
 
 欢迎补充实测过的芯片与网卡。数据在 [data](data) 目录，每款芯片一个 YAML 文件，README 由 [generator workflow](.github/workflows/generator.yaml) 自动生成，**请不要直接改 README.md**。
